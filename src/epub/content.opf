@@ -31,48 +31,48 @@
 		<dc:title id="title">Short Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Fiction</meta>
 		<dc:subject id="subject-1">Children's stories, English</dc:subject>
-		<dc:subject id="subject-2">Christian fiction</dc:subject>
-		<dc:subject id="subject-3">Fairy tales</dc:subject>
-		<dc:subject id="subject-4">Conduct of life--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-5">Fantasy fiction</dc:subject>
-		<dc:subject id="subject-6">Love stories</dc:subject>
-		<dc:subject id="subject-7">Short stories</dc:subject>
-		<dc:subject id="subject-8">Fairies--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-9">Fairy tales--England</dc:subject>
-		<dc:subject id="subject-10">Highlands (Scotland)--Fiction</dc:subject>
-		<dc:subject id="subject-11">Princesses--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-12">Scotland--Fiction</dc:subject>
-		<dc:subject id="subject-13">Fairy tales--Great Britain</dc:subject>
-		<dc:subject id="subject-14">Kings and rulers--Juvenile fiction</dc:subject>
-		<dc:subject id="subject-15">Parent and child--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85023798</meta>
+		<dc:subject id="subject-2">Christian fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85025090</meta>
+		<dc:subject id="subject-3">Fairy tales</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85046925</meta>
+		<dc:subject id="subject-4">Conduct of life--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85046925</meta>
+		<dc:subject id="subject-5">Fantasy fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85047114</meta>
+		<dc:subject id="subject-6">Love stories</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85078595</meta>
+		<dc:subject id="subject-7">Short stories</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh85121813</meta>
+		<dc:subject id="subject-8">Fairies--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008103471</meta>
+		<dc:subject id="subject-9">Fairy tales--England</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008103476</meta>
+		<dc:subject id="subject-10">Highlands (Scotland)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2008105497</meta>
+		<dc:subject id="subject-11">Princesses--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2008109767</meta>
+		<dc:subject id="subject-12">Scotland--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">sh2008111215</meta>
+		<dc:subject id="subject-13">Fairy tales--Great Britain</dc:subject>
 		<meta property="authority" refines="#subject-13">LCSH</meta>
 		<meta property="term" refines="#subject-13">sh2009124058</meta>
+		<dc:subject id="subject-14">Kings and rulers--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-14">LCSH</meta>
 		<meta property="term" refines="#subject-14">sh2009128067</meta>
+		<dc:subject id="subject-15">Parent and child--Juvenile fiction</dc:subject>
 		<meta property="authority" refines="#subject-15">LCSH</meta>
 		<meta property="term" refines="#subject-15">sh2010105088</meta>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
